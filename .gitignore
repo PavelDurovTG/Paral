@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/build*/
+/data/*.csv
+/runs/*.pth
+/generation_report.json
+/Итог_курсовой.md
+/*.pdf

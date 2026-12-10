@@ -1,0 +1,88 @@
+{
+  "seed": 42,
+  "rows": 132550,
+  "runs": 550,
+  "sample_interval_min": 0.5,
+  "integration_step_min": 0.25,
+  "classes": {
+    "0": "normal",
+    "1": "leak",
+    "2": "catalyst_poisoning",
+    "3": "cooling_failure",
+    "4": "blockage_unknown"
+  },
+  "features": [
+    "temperature_reactor_c",
+    "temperature_coolant_c",
+    "pressure_bar",
+    "delta_pressure_bar",
+    "flow_in_m3_min",
+    "flow_out_m3_min",
+    "concentration_b_kmol_m3",
+    "level_m"
+  ],
+  "max_volume_balance_error_m3": 6.777564620641385e-15,
+  "max_molar_balance_error_kmol": 1.2366843660238658e-14,
+  "state_min": {
+    "V_m3": 1.2389514516719793,
+    "N_A_kmol": 0.19443167533100905,
+    "N_B_kmol": 0.3803322962548986,
+    "T_K": 321.305859441182,
+    "T_j_K": 301.54985857701206,
+    "pump_integral_bar": -0.42895179061343397
+  },
+  "state_max": {
+    "V_m3": 1.9640415645953886,
+    "N_A_kmol": 2.770462023961722,
+    "N_B_kmol": 3.5824581277543754,
+    "T_K": 359.05213503008525,
+    "T_j_K": 348.8987760467204,
+    "pump_integral_bar": 0.8289885271939447
+  },
+  "rows_by_split_label": {
+    "test": {
+      "0": 18421,
+      "1": 4367,
+      "2": 4623,
+      "3": 4487,
+      "4": 4252
+    },
+    "train": {
+      "0": 42582,
+      "1": 11257,
+      "2": 11869,
+      "3": 11412,
+      "4": 0
+    },
+    "val": {
+      "0": 10464,
+      "1": 3041,
+      "2": 2888,
+      "3": 2887,
+      "4": 0
+    }
+  },
+  "runs_by_split_fault": {
+    "test": {
+      "0": 30,
+      "1": 30,
+      "2": 30,
+      "3": 30,
+      "4": 30
+    },
+    "train": {
+      "0": 80,
+      "1": 80,
+      "2": 80,
+      "3": 80,
+      "4": 0
+    },
+    "val": {
+      "0": 20,
+      "1": 20,
+      "2": 20,
+      "3": 20,
+      "4": 0
+    }
+  }
+}
